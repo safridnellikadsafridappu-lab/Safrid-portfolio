@@ -40,8 +40,60 @@ nav a{margin:0 7px;font-size:12px}
 .profile{width:170px;height:170px;font-size:48px}
 section{padding:55px 7%}
 }
+* Scroll reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(45px);
+  transition: opacity 0.9s ease, transform 0.9s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Poster animation */
+.project {
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.project:hover {
+  transform: translateY(-12px) rotate(2deg) scale(1.04);
+  box-shadow: 0 12px 30px #2867cf55;
+}
+
+/* Smooth card animation */
+.card {
+  transition: transform 0.5s ease, border-color 0.5s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .project, .card {
+    transition: none;
+  }
+}  
 </style>
 </head>
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+  const items = document.querySelectorAll(
+    "section, .card, .project, footer"
+  );
+
+  items.forEach(item => item.classList.add("reveal"));
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  items.forEach(item => observer.observe(item));
+});
+</script>
 <body>
   
 <script>
