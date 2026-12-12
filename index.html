@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safrid Ahamad | Digital Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080d18;color:#fff;line-height:1.7}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 8%;background:#0d1423;position:sticky;top:0;z-index:10}
+.logo{font-size:23px;font-weight:bold;color:#65a7ff}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:#65a7ff}
+.hero{min-height:85vh;display:flex;align-items:center;justify-content:space-between;gap:30px;padding:70px 10%;background:linear-gradient(120deg,#080d18,#142d55)}
+.hero h1{font-size:clamp(38px,6vw,65px);line-height:1.2;margin:15px 0}
+.hero h1 span{color:#65a7ff}
+.hero p{color:#c2cde0;max-width:550px;margin:18px 0}
+.tag{color:#65a7ff;letter-spacing:3px;font-size:13px}
+.profile{width:240px;height:240px;border-radius:50%;border:4px solid #65a7ff;background:#172b4c;display:flex;align-items:center;justify-content:center;font-size:65px;font-weight:bold;box-shadow:0 0 45px #2867cf55;flex-shrink:0}
+.btn{display:inline-block;padding:12px 23px;background:#2867cf;color:white;text-decoration:none;border-radius:7px;margin:8px 8px 0 0}
+.btn.outline{background:transparent;border:1px solid #65a7ff}
+section{padding:75px 10%}
+h2{font-size:32px;margin-bottom:25px}
+h2 span{color:#65a7ff}
+.about p{color:#bdc8da;max-width:850px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.card{background:#111c30;border:1px solid #263957;padding:25px;border-radius:12px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#65a7ff}
+.card h3{color:#83b7ff;margin-bottom:10px}
+.card p{color:#bdc8da;font-size:14px}
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skills span{background:#142947;border:1px solid #31578c;padding:10px 17px;border-radius:25px;color:#c9ddff}
+.project{min-height:145px;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#16325b,#101a2d);border-radius:10px;color:#b9d7ff;font-weight:bold}
+.contact{text-align:center;background:#101b2d}
+footer{text-align:center;padding:25px;color:#9aa9c0;background:#080d18;font-size:13px}
+@media(max-width:700px){
+nav{padding:16px 5%;flex-wrap:wrap;gap:12px}
+nav a{margin:0 7px;font-size:12px}
+.hero{flex-direction:column-reverse;text-align:center;padding:55px 7%}
+.profile{width:170px;height:170px;font-size:48px}
+section{padding:55px 7%}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">SA.</div>
+<div>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<header class="hero" id="home">
+<div>
+<div class="tag">WELCOME TO MY PORTFOLIO</div>
+<h1>Hello, I'm<br><span>Safrid Ahamad.</span></h1>
+<h3>Digital Marketing | Web Development | Graphic Design</h3>
+<p>Combining creativity, technology and digital skills to create meaningful online experiences.</p>
+<a class="btn" href="#projects">View Projects</a>
+<a class="btn outline" href="#contact">Contact Me</a>
+</div>
+<div class="profile">SA</div>
+</header>
+
+<section class="about" id="about">
+<div class="tag">GET TO KNOW ME</div>
+<h2>About <span>Me</span></h2>
+<p>I am a motivated professional with training in Digital Marketing, Accounting and Graphic Design. I have knowledge of SEO, Google Ads, Social Media Marketing, WordPress, Shopify, Web Development and creative design. I enjoy combining creativity and technology to build meaningful digital experiences. I am always interested in learning new skills and improving my work.</p>
+</section>
+
+<section id="skills">
+<div class="tag">WHAT I KNOW</div>
+<h2>My <span>Skills</span></h2>
+<div class="skills">
+<span>SEO</span><span>Google Ads</span>
+<span>Social Media Marketing</span><span>WordPress</span>
+<span>Shopify</span><span>Web Development</span>
+<span>Graphic Design</span><span>Adobe Photoshop</span>
+<span>Content Creation</span><span>Video Editing</span>
+<span>Marketing Analytics</span>
+</div>
+</section>
+
+<section id="services">
+<div class="tag">WHAT I CAN DO</div>
+<h2>My <span>Services</span></h2>
+<div class="cards">
+<div class="card"><h3>Digital Marketing</h3><p>Digital marketing support and online promotion.</p></div>
+<div class="card"><h3>Google Ads</h3><p>Campaign setup and advertising support.</p></div>
+<div class="card"><h3>Social Media</h3><p>Social media content and page management.</p></div>
+<div class="card"><h3>Website Development</h3><p>Modern website creation and management.</p></div>
+<div class="card"><h3>Graphic Design</h3><p>Creative posters and promotional designs.</p></div>
+<div class="card"><h3>Resume Design</h3><p>Professional resume design and formatting.</p></div>
+</div>
+</section>
+
+<section id="projects">
+<div class="tag">MY CREATIVE WORK</div>
+<h2>Selected <span>Projects</span></h2>
+<div class="cards">
+<div class="project">Project 01 – Poster Design</div>
+<div class="project">Project 02 – Poster Design</div>
+<div class="project">Project 03 – Poster Design</div>
+<div class="project">Project 04 – Poster Design</div>
+<div class="project">Project 05 – Poster Design</div>
+<div class="project">Project 06 – Poster Design</div>
+<div class="project">Project 07 – Poster Design</div>
+<div class="project">Project 08 – Poster Design</div>
+<div class="project">Project 09 – Poster Design</div>
+</div>
+</section>
+
+<section>
+<div class="tag">MY LEARNING JOURNEY</div>
+<h2>Education & <span>Training</span></h2>
+<div class="cards">
+<div class="card"><h3>Digital Marketing</h3><p>Course completed.</p></div>
+<div class="card"><h3>Graphic Design</h3><p>Course completed.</p></div>
+<div class="card"><h3>Accounting</h3><p>Tally Prime with GST training.</p></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="tag">LET'S CONNECT</div>
+<h2>Contact <span>Me</span></h2>
+<p>Have a project or opportunity? Let's connect!</p>
+<p>Email: safridappu@gmail.com</p>
+<p>Location: Sullia, Karnataka, India</p>
+<a class="btn" href="mailto:safridappu@gmail.com">Send Email</a>
+<a class="btn outline" href="https://www.instagram.com/_.safrid_ahamad_60/">Instagram</a>
+</section>
+
+<footer>
+© 2026 Safrid Ahamad. All Rights Reserved.
+</footer>
+
+</body>
+</html>
